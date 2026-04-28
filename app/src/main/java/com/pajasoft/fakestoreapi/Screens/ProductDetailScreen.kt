@@ -64,7 +64,6 @@ fun ProductDetailScreen(id: Int) {
                     .padding(16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                // Imagen
                 ElevatedCard(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -83,7 +82,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(16.dp))
 
-                // Categoria e ID
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween
@@ -101,7 +99,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                // Titulo
                 Text(
                     text = product!!.title,
                     fontSize = 16.sp,
@@ -112,7 +109,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                // Precio
                 Text(
                     text = "$${product!!.price}",
                     fontSize = 24.sp,
@@ -123,7 +119,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(8.dp))
 
-                // Rating
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.fillMaxWidth()
@@ -147,7 +142,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(12.dp))
 
-                // Descripcion
                 Text(
                     text = "Descripción",
                     fontSize = 14.sp,
@@ -167,7 +161,6 @@ fun ProductDetailScreen(id: Int) {
 
                 Spacer(modifier = Modifier.height(24.dp))
 
-                // Boton agregar al carrito
                 Button(
                     onClick = { },
                     modifier = Modifier.fillMaxWidth()
